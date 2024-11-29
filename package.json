@@ -4,9 +4,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "rimraf ./build && tsc",
-    "start:dev": "npx nodemon",
-    "start": "npm run build && node build/index.js"
+    "build": "node init && rimraf ./build && tsc",
+    "start:dev": "node init && npx nodemon",
+    "start": "node init && npm run build && node build/index.js"
   },
   "keywords": [],
   "author": "",
@@ -20,6 +20,7 @@
     "express": "^4.21.1",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.7.1",
+    "node-fetch": "^3.3.2",
     "rimraf": "^6.0.1",
     "uuid": "^10.0.0",
     "winston": "^3.15.0"

@@ -1,4 +1,4 @@
 node_modules/
-.env
 build/
 src/utils/logs/*.log
+config.bat
